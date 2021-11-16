@@ -1,15 +1,13 @@
 # File structure
 
 ---
-### Shortcuts
-* [**Reference**](reference.md)
 
 ## Files
 
 ---
 Files is similar to the [mods](#mods) directory,
 but the mods in this directory cannot be disabled in the content manager.
-Additionaly, the `UISchema.xsd` file is located there.
+Additionally, the `UISchema.xsd` file is located there.
 ## mods
 
 ---
@@ -27,8 +25,10 @@ For a valid mod, its required that the following statements are true:
 
 ## version (json)
 
-property name | type | default | description
-:---: | :---: | :---: | :---
-title       | string | null | The mod's title.
-version     | string | null | The mod's version.
-gameVersion | string | null | The target engine build version.
+property name | type |    default    | description
+ :----------: | :----: | :-----------: | :---
+    title     | string | null          | Mod title.
+   version    | string | null          | Mod version.
+ gameVersion  | string | null          | Target engine build version.
+     xml      | string | "Layouts.xml" | UI Layout XML file name.
+    script    | string | "script.txt"  | Mod script file name.

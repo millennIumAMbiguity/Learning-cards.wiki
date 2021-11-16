@@ -1,18 +1,13 @@
 # Reference
 
 ---
-### Shortcuts
-* [**File structure**](file structure.md)
-* [**Structure**](#Structure)
-* [**Data**](#Data)
-* [**Control**](#Control)
 
 ## Structure
 
 ---
 instruction | short description | description
 :---:|----------------------|---
-[?](Structure/get-argument.md) | get argument         | On execution, will be replaced by the argument.
+[**?**](https://github.com/millennIumAMbiguity/Learning-cards/wiki/get-argument) | get argument         | On execution, will be replaced by the argument.
   $  | get variable         | Informs the code that the following name is of type variable.
   =  | assign variable      | Assigns a value to a variable or set target to new object of with name or index.
  +=  | append to variable   | Appends a value to a variable or joins a string.
