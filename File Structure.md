@@ -1,4 +1,3 @@
-# File structure
 ## Files
 Files is similar to the [mods](#mods) directory,
 but the mods in this directory cannot be disabled in the content manager.
