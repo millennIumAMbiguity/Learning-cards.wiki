@@ -1,4 +1,3 @@
-[**<<<**](Home.md)
 # File structure
 
 ---
