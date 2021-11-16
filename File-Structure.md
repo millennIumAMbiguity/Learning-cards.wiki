@@ -15,10 +15,10 @@ For a valid mod, its required that the following statements are true:
 4. [`version.json`](#version-json) contains all following properties: "title", "version", and "gameVersion".
 
 ## version (json)
-property name | type |    default    | description
- :----------: | :----: | :-----------: | :---
-    title     | string | null          | Mod title.
-   version    | string | null          | Mod version.
- gameVersion  | string | null          | Target engine build version.
-     xml      | string | "Layouts.xml" | UI Layout XML file name.
-    script    | string | "script.txt"  | Mod script file name.
+property name | type   |    default    | description
+:-----------: | :----: | :-----------: | :---
+title         | string | null          | Mod title.
+version       | string | null          | Mod version.
+gameVersion   | string | null          | Target engine build version.
+xml           | string | "Layouts.xml" | UI Layout XML file name.
+script        | string | "script.txt"  | Mod script file name.
