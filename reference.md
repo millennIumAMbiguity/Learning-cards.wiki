@@ -1,10 +1,5 @@
 # Reference
-
----
-
 ## Structure
-
----
 instruction | short description | description
 :---:|----------------------|---
 [**?**](https://github.com/millennIumAMbiguity/Learning-cards/wiki/get-argument) | get argument         | On execution, will be replaced by the argument.
@@ -20,8 +15,6 @@ instruction | short description | description
  NaN | default value        | Used when nothing is used as parameter or when nothing is returned.
 
 ## Data
-
----
 instruction | short description | description
 :---:|----------------------|---
 **Primitive**               |
@@ -31,8 +24,6 @@ players | array             | Array containing all player classes.
 layout  | array             | Array containing all the created UI elements.
 
 ## Control
-
----
 instruction | short description | description
 :---:|----------------------|---
 **Conditionals**            |
