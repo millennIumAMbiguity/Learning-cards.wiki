@@ -1,4 +1,4 @@
-# ? (get argument)
+## ?
 
 On execution, the **?** symbol will be replaced with the argument's value.
 
