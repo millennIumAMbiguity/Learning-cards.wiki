@@ -1,4 +1,4 @@
-## If( boolian, command, command *optional* )
+## If( boolean, command, command *optional* )
 
 The If statement is a function that executes a instruction based on a condition.
 

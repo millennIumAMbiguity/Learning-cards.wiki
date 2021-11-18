@@ -17,7 +17,7 @@ instruction | short description | description
 ## Primitive
 instruction | short description | description
 :---:|---|---
-[var](https://github.com/millennIumAMbiguity/Learning-cards/wiki/501) | variable | A variable is a named location in memory, can be ether text or a number.
+[var](https://github.com/millennIumAMbiguity/Learning-cards/wiki/Variable) | variable | A variable is a named location in memory, can be ether text or a number.
 
 ## Composite
 instruction | short description | description
@@ -29,17 +29,17 @@ instruction | short description | description
 ## Relational Operators
 instruction | short description | description
 :---:|---|---
-[==](https://github.com/millennIumAMbiguity/Learning-cards/wiki/501) | equal to                 | Checks if two values are equal.
-[!=](https://github.com/millennIumAMbiguity/Learning-cards/wiki/501) | not equal to             | Checks if two values are not equal.
-[<](https://github.com/millennIumAMbiguity/Learning-cards/wiki/501)  | less than                | Checks if one value is less than another.
-[<=](https://github.com/millennIumAMbiguity/Learning-cards/wiki/501) | less than or equal to    | Checks if one value is less than or equal to another.
-[>](https://github.com/millennIumAMbiguity/Learning-cards/wiki/501)  | greater than             | Checks if one value is greater than another.
-[>=](https://github.com/millennIumAMbiguity/Learning-cards/wiki/501) | greater than or equal to | Checks if one value is greater than or equal to another.
+[==](https://github.com/millennIumAMbiguity/Learning-cards/wiki/Equals)          | equal to                 | Checks if two values are equal.
+[!=](https://github.com/millennIumAMbiguity/Learning-cards/wiki/NotEquals)       | not equal to             | Checks if two values are not equal.
+[<](https://github.com/millennIumAMbiguity/Learning-cards/wiki/Less)             | less than                | Checks if one value is less than another.
+[<=](https://github.com/millennIumAMbiguity/Learning-cards/wiki/LessOrEquals)    | less than or equal to    | Checks if one value is less than or equal to another.
+[>](https://github.com/millennIumAMbiguity/Learning-cards/wiki/Greater)          | greater than             | Checks if one value is greater than another.
+[>=](https://github.com/millennIumAMbiguity/Learning-cards/wiki/GreaterOrEquals) | greater than or equal to | Checks if one value is greater than or equal to another.
 
 ## Conditionals
 instruction | short description | description
 :---:|---|---
-[if](https://github.com/millennIumAMbiguity/Learning-cards/wiki/501) | if statement | Allows the program to make a decision about which code to execute.
+[if](https://github.com/millennIumAMbiguity/Learning-cards/wiki/If-statement) | if statement | Allows the program to make a decision about which code to execute.
 
 # Math
 ## Operators

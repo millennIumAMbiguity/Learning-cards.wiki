@@ -29,3 +29,11 @@ Output: Hello_World!
 >compile | arg: test | return ? + 3 * 4;
 return Add(?, Multiply(3, 4))
 ```
+
+Worth to mention is that variables can be created and written to from the terminal.
+
+```
+>my_var = hello;
+>return $my_var;
+Output: hello
+```
