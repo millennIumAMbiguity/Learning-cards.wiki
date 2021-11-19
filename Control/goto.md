@@ -4,7 +4,7 @@ The goto command is one of the most important commands for control. By giving a 
 By giving a text, it will go to a jump point by that name.
 When given `+` followed by a number, it will move forward that amount of rows, if `-` is used instead it will go back to that amount of lines.
 
-The fist line is 1, attempting to go to line 0 will go to the first line.
+The first line is 1, attempting to go to line 0 will go to the first line.
 
 ### Examples
 
