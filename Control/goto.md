@@ -8,7 +8,7 @@ The fist line is 1, attempting to go to line 0 will go to the first line.
 
 ### Examples
 
-```
+```php
 foo = Hello;
 goto 4;
 foo = World!;
@@ -16,7 +16,7 @@ return $foo;
 //Output: Hello
 ```
 
-```
+```php
 foo = 10;
 if(?, goto end);
 foo = 0;
@@ -27,7 +27,7 @@ return $foo;
 
 A traditional for loop can be written like this:
 
-```
+```php
 index = 0;
 output = output:;
 loop: if (GreaterOrEqual($index, 3), goto end);
@@ -40,7 +40,7 @@ end: Msg($output);
 
 For advanced usage, a integer can be used as a goto target.
 This script will go back 5 rows on the first iteration. when `goo` reaches `0`, the goto will go to line 1 and then go to the end jump point.
-```
+```php
 if (Equals($goo, 0), goto end);
 Msg($goo);
 goo = -5;
@@ -55,3 +55,6 @@ end:
 Msg($foo);
 //output message: count:1234234344
 ```
+---
+**Read more:**
+* [if](https://github.com/millennIumAMbiguity/Learning-cards/wiki/If-statement)
