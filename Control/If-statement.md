@@ -20,3 +20,7 @@ return $my_var;
 //    ? == true:  5;
 //    ? == false: 10;
 ```
+
+---
+**Read more:**
+* [goto](https://github.com/millennIumAMbiguity/Learning-cards/wiki/goto).

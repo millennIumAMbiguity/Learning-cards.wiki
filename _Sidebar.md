@@ -14,6 +14,7 @@
     * [Composite](https://github.com/millennIumAMbiguity/Learning-cards/wiki/Reference#Composite)
   * [Control](https://github.com/millennIumAMbiguity/Learning-cards/wiki/Reference#Control)
     * [Relational Operators](https://github.com/millennIumAMbiguity/Learning-cards/wiki/Reference#Relational-operators)
+    * [Row Manipulation](https://github.com/millennIumAMbiguity/Learning-cards/wiki/Reference#Row-manipulation)
     * [Conditionals](https://github.com/millennIumAMbiguity/Learning-cards/wiki/Reference#Conditionals)
   * [Math](https://github.com/millennIumAMbiguity/Learning-cards/wiki/Reference#math)
     * [Operators](https://github.com/millennIumAMbiguity/Learning-cards/wiki/Reference#operators)

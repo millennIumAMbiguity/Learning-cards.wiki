@@ -1,4 +1,4 @@
-##Msg( text )
+## Msg( text )
 
 The message command is used to display a popup message to the user.
 

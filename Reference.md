@@ -36,6 +36,11 @@ instruction | short description | description
 [>](https://github.com/millennIumAMbiguity/Learning-cards/wiki/Greater)          | greater than             | Checks if one value is greater than another.
 [>=](https://github.com/millennIumAMbiguity/Learning-cards/wiki/GreaterOrEquals) | greater than or equal to | Checks if one value is greater than or equal to another.
 
+## Row Manipulation
+instruction | short description | description
+:---:|---|---
+[goto](https://github.com/millennIumAMbiguity/Learning-cards/wiki/goto) | goto | Jumps to a specific or increments line of code.
+
 ## Conditionals
 instruction | short description | description
 :---:|---|---
@@ -83,6 +88,10 @@ instruction | short description | description
 ## Layout
 instruction | short description | description
 :---:|---|---
+[Add](https://github.com/millennIumAMbiguity/Learning-cards/wiki/Layout-Add)       | Add layout element    | Add layout by name or index.
+[Clear](https://github.com/millennIumAMbiguity/Learning-cards/wiki/Layout-Clear)   | Clear layout          | Clear layout of all elements.
+[Remove](https://github.com/millennIumAMbiguity/Learning-cards/wiki/Layout-Remove) | Remove layout element | Remove layout by name or index.
+[Set](https://github.com/millennIumAMbiguity/Learning-cards/wiki/Layout-Set)       | Set layout new layout | Clear layout and set layout at index 0.
 
 ## Message
 instruction | short description | description
